@@ -1,0 +1,26 @@
+# مخرجات الشغل: مش بنرفعها
+work/
+out/
+*.mp4
+*.wav
+*.mp3
+*.srt
+*.png
+*.jpg
+!Visuals/prompts/*.png
+voices/
+models/
+music/
+
+# أسرار: عمرها ما تترفع
+.env
+*.key
+*.pem
+secrets*
+
+# ملفات النظام
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
